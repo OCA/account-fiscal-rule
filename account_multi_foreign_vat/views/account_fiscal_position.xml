@@ -8,10 +8,7 @@
         <field name="inherit_id" ref="account.view_account_position_form" />
         <field name="arch" type="xml">
             <xpath expr="//field[@name='country_id']" position="attributes">
-                <attribute name="attrs">{}</attribute>
-                <attribute
-                    name="options"
-                >{'no_open': True, 'no_create': True}</attribute>
+                <attribute name="required">False</attribute>
             </xpath>
         </field>
     </record>

@@ -4,11 +4,11 @@
 {
     "name": "Account fiscal position - Multi foreign VAT",
     "summary": "Allow having multiple foreign vat with same location",
-    "version": "16.0.1.0.0",
+    "version": "20.0.1.0.0",
     "author": "ForgeFlow S.L.,Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/account-fiscal-rule",
     "license": "AGPL-3",
-    "depends": ["account", "base_vat", "partner_identification"],
+    "depends": ["account"],
     "data": [
         "views/account_fiscal_position.xml",
         "views/account_move.xml",
