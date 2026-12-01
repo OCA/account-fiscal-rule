@@ -1,0 +1,11 @@
+[project]
+name = "odoo-addons-oca-account-fiscal-rule"
+version = "20.0.20261201.0"
+dependencies = [
+    "odoo-addon-account_fiscal_position_vies_warning==20.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 20.0",
+]
