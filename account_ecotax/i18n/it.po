@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2025-03-25 11:06+0000\n"
+"PO-Revision-Date: 2026-12-02 16:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.report_invoice_document
@@ -129,7 +129,7 @@ msgstr "Codice"
 #. module: account_ecotax
 #: model:ir.ui.menu,name:account_ecotax.menu_ecotax_collector
 msgid "Collector"
-msgstr ""
+msgstr "Collettore"
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__company_id
@@ -153,7 +153,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__country_ids
 #: model:ir.model.fields,field_description:account_ecotax.field_ecotax_line_product__country_ids
 msgid "Countries"
-msgstr ""
+msgstr "Nazioni"
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_category__create_uid
@@ -271,7 +271,7 @@ msgstr ""
 #. module: account_ecotax
 #: model:ir.actions.act_window,name:account_ecotax.action_ecotax_classification
 msgid "Ecotax Classification"
-msgstr ""
+msgstr "Classificazione imposta ecologica"
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__ecotax_coef
@@ -313,7 +313,7 @@ msgstr "Unità imposta ecologica"
 #. module: account_ecotax
 #: model:ir.actions.act_window,name:account_ecotax.action_ecotax_category
 msgid "Ecotax category"
-msgstr ""
+msgstr "Categoria imposte ecologica"
 
 #. module: account_ecotax
 #: model:ir.actions.act_window,name:account_ecotax.action_ecotax_collector
@@ -345,6 +345,8 @@ msgid ""
 "Ecotax will be applied when delivered in the listed countries (or all "
 "countries if empty)"
 msgstr ""
+"L'imposta ecologica verrà applicata quando consegnata nelle nazioni elencate "
+"(o tutte se vuota)"
 
 #. module: account_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.product_normal_form_view
@@ -655,7 +657,7 @@ msgstr "Sezione"
 #. module: account_ecotax
 #: model:ir.ui.menu,name:account_ecotax.menu_ecotax_sector
 msgid "Sector"
-msgstr ""
+msgstr "Settore"
 
 #. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_account_ecotax_classification__company_id
@@ -683,6 +685,8 @@ msgstr "Stato fornitore"
 #: code:addons/account_ecotax/models/account_move_line_ecotax.py:0
 msgid "The ecotax lines of a posted document cannot be modified."
 msgstr ""
+"Le righe dell'imposta ecologica di un documento inviato non possono essere "
+"modificate."
 
 #. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_account_move_line_ecotax__quantity
