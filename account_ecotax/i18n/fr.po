@@ -87,6 +87,7 @@ msgstr "Archivé"
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__categ_id
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_category
 msgid "Category"
 msgstr "Catégorie"
 
@@ -94,6 +95,7 @@ msgstr "Catégorie"
 #: model:ir.model.fields,field_description:account_ecotax.field_account_move_line_ecotax__classification_id
 #: model:ir.model.fields,field_description:account_ecotax.field_ecotax_line_mixin__classification_id
 #: model:ir.model.fields,field_description:account_ecotax.field_ecotax_line_product__classification_id
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_classification
 #: model_terms:ir.ui.view,arch_db:account_ecotax.ecotax_classification_search
 msgid "Classification"
 msgstr "Classification"
@@ -125,6 +127,11 @@ msgid "Code"
 msgstr "Code"
 
 #. module: account_ecotax
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_collector
+msgid "Collector"
+msgstr ""
+
+#. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__company_id
 msgid "Company"
 msgstr "Société"
@@ -132,8 +139,16 @@ msgstr "Société"
 #. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_product_product__all_ecotax_line_product_ids
 msgid ""
-"Contain all ecotaxs classification defined in product templateand the additionnal.\n"
-"ecotaxs defined in product variant. For more detailssee the product variant accounting tab"
+"Contain all ecotaxs classification defined in product templateand the "
+"additionnal.\n"
+"ecotaxs defined in product variant. For more detailssee the product variant "
+"accounting tab"
+msgstr ""
+
+#. module: account_ecotax
+#: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__country_ids
+#: model:ir.model.fields,field_description:account_ecotax.field_ecotax_line_product__country_ids
+msgid "Countries"
 msgstr ""
 
 #. module: account_ecotax
@@ -202,6 +217,7 @@ msgstr ""
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_move_line__subtotal_ecotax
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.view_move_form_inherit
 msgid "Ecotax"
 msgstr "Écotaxe"
@@ -238,6 +254,11 @@ msgstr ""
 #: model:ir.model.fields,help:account_ecotax.field_ecotax_line_mixin__amount_total
 msgid ""
 "Ecotax Amount total computed from Classification or forced ecotax amount"
+msgstr ""
+
+#. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_classification
+msgid "Ecotax Classification"
 msgstr ""
 
 #. module: account_ecotax
@@ -278,12 +299,19 @@ msgid "Ecotax Unit"
 msgstr ""
 
 #. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_category
+msgid "Ecotax category"
+msgstr ""
+
+#. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_collector
 #: model:ir.model,name:account_ecotax.model_ecotax_collector
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__collector_id
 msgid "Ecotax collector"
 msgstr ""
 
 #. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_sector
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__sector_id
 msgid "Ecotax sector"
 msgstr ""
@@ -297,15 +325,11 @@ msgid ""
 msgstr ""
 
 #. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_classification
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_classification
-msgid "Ecotaxe Classification"
-msgstr ""
-
-#. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_category
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_category
-msgid "Ecotaxe category"
+#: model:ir.model.fields,help:account_ecotax.field_account_ecotax_classification__country_ids
+#: model:ir.model.fields,help:account_ecotax.field_ecotax_line_product__country_ids
+msgid ""
+"Ecotax will be applied when delivered in the listed countries (or all "
+"countries if empty)"
 msgstr ""
 
 #. module: account_ecotax
@@ -319,20 +343,8 @@ msgid "Ecotaxe classification"
 msgstr ""
 
 #. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_collector
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_collector
-msgid "Ecotaxe collector"
-msgstr ""
-
-#. module: account_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.view_move_line_ecotax_form
 msgid "Ecotaxe lines"
-msgstr ""
-
-#. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_sector
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_sector
-msgid "Ecotaxe sector"
 msgstr ""
 
 #. module: account_ecotax
@@ -416,8 +428,6 @@ msgstr ""
 #: code:addons/account_ecotax/models/account_move.py:0
 #: model:ir.model.fields,field_description:account_ecotax.field_account_bank_statement_line__amount_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_move__amount_ecotax
-#: model:ir.model.fields,field_description:account_ecotax.field_account_payment__amount_ecotax
-#, python-format
 msgid "Included Ecotax"
 msgstr ""
 
@@ -470,12 +480,20 @@ msgstr ""
 #. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_account_ecotax_classification__supplier_status
 msgid ""
-"MAN ==> Manufacturer: is locally established in the country, and manufactures goods which are subject to ecotaxes\n"
-"under their own name and brand, or designs such goods, subcontracts the manufacturing and then sells them under their own name and brand\n"
-"RES ==> Reseller, under their own brand: is locally established in the country, and sells under their own name or brand goods subject to ecotax manufactured by others\n"
-"INT ==> Introducer: is locally established and sells on the local market goods subject to ecotax coming from other countries of the European Union\n"
-"IMP ==> Importer: is established in France, and sells on the local market goods subject to ecotax coming from countries outsidethe European Union\n"
-"REM ==> Remote vendor: is established in another country of the European Union or outside the EU, and remotely sells good subject to ecotaxes to customers in the country"
+"MAN ==> Manufacturer: is locally established in the country, and "
+"manufactures goods which are subject to ecotaxes\n"
+"under their own name and brand, or designs such goods, subcontracts the "
+"manufacturing and then sells them under their own name and brand\n"
+"RES ==> Reseller, under their own brand: is locally established in the "
+"country, and sells under their own name or brand goods subject to ecotax "
+"manufactured by others\n"
+"INT ==> Introducer: is locally established and sells on the local market "
+"goods subject to ecotax coming from other countries of the European Union\n"
+"IMP ==> Importer: is established in France, and sells on the local market "
+"goods subject to ecotax coming from countries outsidethe European Union\n"
+"REM ==> Remote vendor: is established in another country of the European "
+"Union or outside the EU, and remotely sells good subject to ecotaxes to "
+"customers in the country"
 msgstr ""
 
 #. module: account_ecotax
@@ -596,6 +614,11 @@ msgid "Section"
 msgstr ""
 
 #. module: account_ecotax
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_sector
+msgid "Sector"
+msgstr ""
+
+#. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_account_ecotax_classification__company_id
 msgid ""
 "Specify a company if you want to define this Ecotax Classification only for "
@@ -611,6 +634,12 @@ msgstr ""
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__supplier_status
 msgid "Supplier Status"
+msgstr ""
+
+#. module: account_ecotax
+#. odoo-python
+#: code:addons/account_ecotax/models/account_move_line_ecotax.py:0
+msgid "The ecotax lines of a posted document cannot be modified."
 msgstr ""
 
 #. module: account_ecotax
@@ -638,8 +667,6 @@ msgstr ""
 #. module: account_ecotax
 #. odoo-python
 #: code:addons/account_ecotax/models/account_move.py:0
-#: code:addons/account_ecotax/models/account_move.py:0
-#, python-format
 msgid "Untaxed Amount"
 msgstr ""
 

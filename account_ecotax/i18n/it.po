@@ -87,6 +87,7 @@ msgstr "In archivio"
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__categ_id
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_category
 msgid "Category"
 msgstr "Categoria"
 
@@ -94,6 +95,7 @@ msgstr "Categoria"
 #: model:ir.model.fields,field_description:account_ecotax.field_account_move_line_ecotax__classification_id
 #: model:ir.model.fields,field_description:account_ecotax.field_ecotax_line_mixin__classification_id
 #: model:ir.model.fields,field_description:account_ecotax.field_ecotax_line_product__classification_id
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_classification
 #: model_terms:ir.ui.view,arch_db:account_ecotax.ecotax_classification_search
 msgid "Classification"
 msgstr "Classificazione"
@@ -125,6 +127,11 @@ msgid "Code"
 msgstr "Codice"
 
 #. module: account_ecotax
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_collector
+msgid "Collector"
+msgstr ""
+
+#. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__company_id
 msgid "Company"
 msgstr "Azienda"
@@ -132,13 +139,21 @@ msgstr "Azienda"
 #. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_product_product__all_ecotax_line_product_ids
 msgid ""
-"Contain all ecotaxs classification defined in product templateand the additionnal.\n"
-"ecotaxs defined in product variant. For more detailssee the product variant accounting tab"
+"Contain all ecotaxs classification defined in product templateand the "
+"additionnal.\n"
+"ecotaxs defined in product variant. For more detailssee the product variant "
+"accounting tab"
 msgstr ""
 "Contiene tutte le classificazioni imposte ecologiche definite nel modello di "
 "prodotto e le imposte ecologiche \n"
 "aggiuntive definite nella variante di prodotto. Per maggiori dettagli, "
 "vedere la scheda di contabilità delle varianti di prodotto"
+
+#. module: account_ecotax
+#: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__country_ids
+#: model:ir.model.fields,field_description:account_ecotax.field_ecotax_line_product__country_ids
+msgid "Countries"
+msgstr ""
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_category__create_uid
@@ -206,6 +221,7 @@ msgstr "Nazionale"
 
 #. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_move_line__subtotal_ecotax
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.view_move_form_inherit
 msgid "Ecotax"
 msgstr "Imposta ecologica"
@@ -253,6 +269,11 @@ msgstr ""
 "imposte ecologica forzato"
 
 #. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_classification
+msgid "Ecotax Classification"
+msgstr ""
+
+#. module: account_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__ecotax_coef
 msgid "Ecotax Coef"
 msgstr "Coef. imposta ecologica"
@@ -290,12 +311,19 @@ msgid "Ecotax Unit"
 msgstr "Unità imposta ecologica"
 
 #. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_category
+msgid "Ecotax category"
+msgstr ""
+
+#. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_collector
 #: model:ir.model,name:account_ecotax.model_ecotax_collector
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__collector_id
 msgid "Ecotax collector"
 msgstr "Collettore imposte ecologica"
 
 #. module: account_ecotax
+#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_sector
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__sector_id
 msgid "Ecotax sector"
 msgstr "Settore imposte ecologica"
@@ -311,16 +339,12 @@ msgstr ""
 "peso prodotto * coef. della classificazione imposta ecologica"
 
 #. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_classification
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_classification
-msgid "Ecotaxe Classification"
-msgstr "Classificazione imposta ecologica"
-
-#. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_category
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_category
-msgid "Ecotaxe category"
-msgstr "Categoria imposte ecologica"
+#: model:ir.model.fields,help:account_ecotax.field_account_ecotax_classification__country_ids
+#: model:ir.model.fields,help:account_ecotax.field_ecotax_line_product__country_ids
+msgid ""
+"Ecotax will be applied when delivered in the listed countries (or all "
+"countries if empty)"
+msgstr ""
 
 #. module: account_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.product_normal_form_view
@@ -333,21 +357,9 @@ msgid "Ecotaxe classification"
 msgstr "Classificazione imposta ecologica"
 
 #. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_collector
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_collector
-msgid "Ecotaxe collector"
-msgstr "Collettore imposte ecologica"
-
-#. module: account_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.view_move_line_ecotax_form
 msgid "Ecotaxe lines"
 msgstr "Righe imposte ecologica"
-
-#. module: account_ecotax
-#: model:ir.actions.act_window,name:account_ecotax.action_ecotax_sector
-#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_sector
-msgid "Ecotaxe sector"
-msgstr "Settore imposta ecologica"
 
 #. module: account_ecotax
 #: model_terms:ir.ui.view,arch_db:account_ecotax.ecotax_classification_form
@@ -424,8 +436,8 @@ msgid ""
 "If ecotax is weight based,the ecotax coef must take into account\n"
 "the weight unit of measure (kg by default)"
 msgstr ""
-"Se l'imposta ecologica è basata sul peso, il coefficiente imposta ecologica "
-"\n"
+"Se l'imposta ecologica è basata sul peso, il coefficiente imposta "
+"ecologica \n"
 "deve tenere conto dell'unità di misura del peso (kg per impostazione "
 "predefinita)"
 
@@ -439,8 +451,6 @@ msgstr "Importatore"
 #: code:addons/account_ecotax/models/account_move.py:0
 #: model:ir.model.fields,field_description:account_ecotax.field_account_bank_statement_line__amount_ecotax
 #: model:ir.model.fields,field_description:account_ecotax.field_account_move__amount_ecotax
-#: model:ir.model.fields,field_description:account_ecotax.field_account_payment__amount_ecotax
-#, python-format
 msgid "Included Ecotax"
 msgstr "Imposta ecologica inclusa"
 
@@ -493,12 +503,20 @@ msgstr "Ultimo aggiornamento il"
 #. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_account_ecotax_classification__supplier_status
 msgid ""
-"MAN ==> Manufacturer: is locally established in the country, and manufactures goods which are subject to ecotaxes\n"
-"under their own name and brand, or designs such goods, subcontracts the manufacturing and then sells them under their own name and brand\n"
-"RES ==> Reseller, under their own brand: is locally established in the country, and sells under their own name or brand goods subject to ecotax manufactured by others\n"
-"INT ==> Introducer: is locally established and sells on the local market goods subject to ecotax coming from other countries of the European Union\n"
-"IMP ==> Importer: is established in France, and sells on the local market goods subject to ecotax coming from countries outsidethe European Union\n"
-"REM ==> Remote vendor: is established in another country of the European Union or outside the EU, and remotely sells good subject to ecotaxes to customers in the country"
+"MAN ==> Manufacturer: is locally established in the country, and "
+"manufactures goods which are subject to ecotaxes\n"
+"under their own name and brand, or designs such goods, subcontracts the "
+"manufacturing and then sells them under their own name and brand\n"
+"RES ==> Reseller, under their own brand: is locally established in the "
+"country, and sells under their own name or brand goods subject to ecotax "
+"manufactured by others\n"
+"INT ==> Introducer: is locally established and sells on the local market "
+"goods subject to ecotax coming from other countries of the European Union\n"
+"IMP ==> Importer: is established in France, and sells on the local market "
+"goods subject to ecotax coming from countries outsidethe European Union\n"
+"REM ==> Remote vendor: is established in another country of the European "
+"Union or outside the EU, and remotely sells good subject to ecotaxes to "
+"customers in the country"
 msgstr ""
 "MAN ==> Produttore: è stabilito localmente nel paese e produce beni soggetti "
 "a imposte ecologiche con il proprio nome e marchio, \n"
@@ -635,6 +653,11 @@ msgid "Section"
 msgstr "Sezione"
 
 #. module: account_ecotax
+#: model:ir.ui.menu,name:account_ecotax.menu_ecotax_sector
+msgid "Sector"
+msgstr ""
+
+#. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_account_ecotax_classification__company_id
 msgid ""
 "Specify a company if you want to define this Ecotax Classification only for "
@@ -654,6 +677,12 @@ msgstr "Subtotale"
 #: model:ir.model.fields,field_description:account_ecotax.field_account_ecotax_classification__supplier_status
 msgid "Supplier Status"
 msgstr "Stato fornitore"
+
+#. module: account_ecotax
+#. odoo-python
+#: code:addons/account_ecotax/models/account_move_line_ecotax.py:0
+msgid "The ecotax lines of a posted document cannot be modified."
+msgstr ""
 
 #. module: account_ecotax
 #: model:ir.model.fields,help:account_ecotax.field_account_move_line_ecotax__quantity
@@ -683,8 +712,6 @@ msgstr "Tipo"
 #. module: account_ecotax
 #. odoo-python
 #: code:addons/account_ecotax/models/account_move.py:0
-#: code:addons/account_ecotax/models/account_move.py:0
-#, python-format
 msgid "Untaxed Amount"
 msgstr "Imponibile"
 
@@ -714,3 +741,15 @@ msgstr "collettore"
 #: model_terms:ir.ui.view,arch_db:account_ecotax.ecotax_sector_search
 msgid "sector"
 msgstr "settore"
+
+#~ msgid "Ecotaxe Classification"
+#~ msgstr "Classificazione imposta ecologica"
+
+#~ msgid "Ecotaxe category"
+#~ msgstr "Categoria imposte ecologica"
+
+#~ msgid "Ecotaxe collector"
+#~ msgstr "Collettore imposte ecologica"
+
+#~ msgid "Ecotaxe sector"
+#~ msgstr "Settore imposta ecologica"
