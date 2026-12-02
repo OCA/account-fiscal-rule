@@ -464,3 +464,27 @@ class TestInvoiceEcotax(TestInvoiceEcotaxCommon):
             ),
             variant_without_additional_ecotax,
         )
+
+    def test_07_default_fixed_ecotax_change(self):
+        """Test the stored ecotax amounts follow the classification default amount.
+
+        The default amount of a fixed classification changes after the products
+        are set up, e.g. for a new yearly tariff: the amounts stored on the
+        ecotax line of a template, on the template and on its variant are
+        updated, as well as those of a variant with an additional line.
+        """
+        product = self._make_product(self.ecotax_fixed)
+        variant = self._make_product_variants(self.ecotax_weight)[0]
+        additional_line = self.env["ecotax.line.product"].create(
+            {"product_id": variant.id, "classification_id": self.ecotax_fixed.id}
+        )
+        self.assertEqual(product.ecotax_amount, 5.0)
+        self.assertEqual(variant.fixed_ecotax, 5.0)
+
+        self.ecotax_fixed.default_fixed_ecotax = 7.0
+
+        self.assertEqual(product.ecotax_line_product_ids.amount, 7.0)
+        self.assertEqual(product.product_tmpl_id.ecotax_amount, 7.0)
+        self.assertEqual(product.ecotax_amount, 7.0)
+        self.assertEqual(additional_line.amount, 7.0)
+        self.assertEqual(variant.fixed_ecotax, 7.0)
