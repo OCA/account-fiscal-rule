@@ -76,6 +76,13 @@ class AcountMoveLine(models.Model):
         for line in self:
             if not line.move_id.is_sale_document(include_receipts=True):
                 continue
+            if line.move_id.state != "draft":
+                # the ecotax lines of a posted document are frozen: they are the
+                # base of the ecotax tax lines, of the VAT computed on them and
+                # of the collector reports. They are flushed before the document
+                # is posted (see account.move._post), so leaving them untouched
+                # keeps the stored amounts.
+                continue
             delete_vals_list = [
                 Command.delete(taxline.id) for taxline in line.ecotax_line_ids
             ]

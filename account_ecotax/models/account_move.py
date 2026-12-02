@@ -21,6 +21,14 @@ class AccountMove(models.Model):
         for move in self:
             move.amount_ecotax = sum(move.line_ids.mapped("subtotal_ecotax"))
 
+    def _post(self, soft=True):
+        # The ecotax lines are frozen once the document is posted: they must be
+        # computed while it is still a draft. Posting writes the state of the
+        # document, which flushes the pending computations and would otherwise
+        # recompute the ecotax lines of a document already posted.
+        self.line_ids.flush_recordset()
+        return super()._post(soft=soft)
+
     @api.model
     def _get_tax_totals(
         self, partner, tax_lines_data, amount_total, amount_untaxed, currency
