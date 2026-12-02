@@ -22,15 +22,50 @@ msgid "Account Ecotax Classification"
 msgstr "Classificazione conto imposta ecologica"
 
 #. module: account_ecotax_tax
-#: model:ir.model.fields,field_description:account_ecotax_tax.field_account_move_line__subtotal_ecotax
+#: model:ir.model,name:account_ecotax_tax.model_account_move_line_ecotax
+msgid "Account move line ecotax"
+msgstr ""
+
+#. module: account_ecotax_tax
+#: model:ir.model,name:account_ecotax_tax.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: account_ecotax_tax
+#: model_terms:ir.ui.view,arch_db:account_ecotax_tax.view_company_form_inherit_ecotax_tax
+msgid "Create Ecotax Tax"
+msgstr ""
+
+#. module: account_ecotax_tax
+#: model:account.tax,invoice_label:account_ecotax_tax.tax_ecotax
+msgid "ECOTAX"
+msgstr ""
+
+#. module: account_ecotax_tax
+#: model:account.tax.group,name:account_ecotax_tax.tax_group_ecotax
+msgid "Eco-participation"
+msgstr ""
+
+#. module: account_ecotax_tax
+#: model:account.tax,name:account_ecotax_tax.tax_ecotax
+msgid "EcoTax"
+msgstr ""
+
+#. module: account_ecotax_tax
 #: model:ir.model.fields,field_description:account_ecotax_tax.field_account_tax__is_ecotax
 msgid "Ecotax"
 msgstr "Imposta ecologica"
 
 #. module: account_ecotax_tax
-#: model:ir.model.fields,field_description:account_ecotax_tax.field_account_move_line__ecotax_amount_unit
-msgid "Ecotax Unit"
-msgstr "Unità imposta ecologica"
+#: model:ir.model.fields,field_description:account_ecotax_tax.field_res_company__ecotax_tax_ids
+#: model_terms:ir.ui.view,arch_db:account_ecotax_tax.view_company_form_inherit_ecotax_tax
+msgid "Ecotax Taxes"
+msgstr ""
+
+#. module: account_ecotax_tax
+#: model:ir.model.fields,help:account_ecotax_tax.field_res_company__ecotax_tax_ids
+msgid "Ecotax taxes defined for this company."
+msgstr ""
 
 #. module: account_ecotax_tax
 #: model_terms:ir.ui.view,arch_db:account_ecotax_tax.ecotax_classification_form
@@ -41,11 +76,6 @@ msgstr "Imposte ecologiche"
 #: model:ir.model,name:account_ecotax_tax.model_account_move_line
 msgid "Journal Item"
 msgstr "Movimento contabile"
-
-#. module: account_ecotax_tax
-#: model:ir.model.fields,field_description:account_ecotax_tax.field_account_ecotax_classification__purchase_ecotax_ids
-msgid "Purchase EcoTax"
-msgstr "Imposta ecologica acquisti"
 
 #. module: account_ecotax_tax
 #: model:ir.model.fields,field_description:account_ecotax_tax.field_account_ecotax_classification__sale_ecotax_ids
@@ -62,10 +92,22 @@ msgstr "Imposta"
 msgid ""
 "Warning : To include Ecotax in the VAT tax check this :\n"
 "1: check  \"included in base amount \"\n"
-"2: The Ecotax sequence must be less then VAT tax (in sale and purchase)"
+"2: The Ecotax sequence must be less then VAT tax (in sale)"
 msgstr ""
-"Attenzione: per includere l'imposta ecologica nell'imposta IVA, controllare "
-"quanto segue:\n"
-"1: seleziona \"incluso nell'importo base\"\n"
-"2: la sequenza dell'imposta ecologica deve essere inferiore all'imposta IVA ("
-"in vendita e acquisto)"
+
+#~ msgid "Ecotax Unit"
+#~ msgstr "Unità imposta ecologica"
+
+#~ msgid "Purchase EcoTax"
+#~ msgstr "Imposta ecologica acquisti"
+
+#~ msgid ""
+#~ "Warning : To include Ecotax in the VAT tax check this :\n"
+#~ "1: check  \"included in base amount \"\n"
+#~ "2: The Ecotax sequence must be less then VAT tax (in sale and purchase)"
+#~ msgstr ""
+#~ "Attenzione: per includere l'imposta ecologica nell'imposta IVA, "
+#~ "controllare quanto segue:\n"
+#~ "1: seleziona \"incluso nell'importo base\"\n"
+#~ "2: la sequenza dell'imposta ecologica deve essere inferiore all'imposta "
+#~ "IVA (in vendita e acquisto)"
