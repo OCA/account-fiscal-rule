@@ -1,6 +1,6 @@
 [project]
 name = "odoo-addons-oca-account-fiscal-rule"
-version = "18.0.20261120.0"
+version = "18.0.20261202.0"
 dependencies = [
     "odoo-addon-account_avatax_exemption==18.0.*",
     "odoo-addon-account_avatax_exemption_base==18.0.*",
@@ -9,6 +9,7 @@ dependencies = [
     "odoo-addon-account_avatax_sale_oca==18.0.*",
     "odoo-addon-account_avatax_website_sale==18.0.*",
     "odoo-addon-account_ecotax==18.0.*",
+    "odoo-addon-account_ecotax_report==18.0.*",
     "odoo-addon-account_ecotax_sale==18.0.*",
     "odoo-addon-account_ecotax_sale_tax==18.0.*",
     "odoo-addon-account_ecotax_tax==18.0.*",
