@@ -7,6 +7,7 @@
 from random import choice
 
 from odoo import Command
+from odoo.exceptions import UserError
 from odoo.tests import Form
 
 from odoo.addons.base.tests.common import BaseCommon
@@ -407,6 +408,33 @@ class TestInvoiceEcotaxCommon(BaseCommon):
             variant_2.product_tmpl_id.ecotax_line_product_ids,
         )
 
+    def _test_08_ecotax_by_country(self):
+        """
+        Test default ecotax by country
+        """
+        self.invoice_partner.write({"country_id": self.env.ref("base.fr").id})
+        invoice = self._make_invoice(products=self._make_product(self.ecotax_fixed))
+        # no country ecotax classification is set
+        self.assertEqual(
+            invoice.invoice_line_ids.ecotax_line_ids.classification_id,
+            self.ecotax_fixed,
+        )
+        # in case of wrong country, the ecotax is not set
+        self.ecotax_fixed.write(
+            {"country_ids": [Command.link(self.env.ref("base.de").id)]}
+        )
+        invoice.write({"partner_id": self.invoice_partner.id})
+        self.assertFalse(invoice.invoice_line_ids.ecotax_line_ids.classification_id)
+        # in case the same country is set, the ecotax is set as well
+        self.ecotax_fixed.write(
+            {"country_ids": [Command.link(self.env.ref("base.fr").id)]}
+        )
+        invoice.write({"partner_id": self.invoice_partner.id})
+        self.assertEqual(
+            invoice.invoice_line_ids.ecotax_line_ids.classification_id,
+            self.ecotax_fixed,
+        )
+
 
 class TestInvoiceEcotax(TestInvoiceEcotaxCommon):
     def test_01_default_fixed_ecotax(self):
@@ -488,3 +516,47 @@ class TestInvoiceEcotax(TestInvoiceEcotaxCommon):
         self.assertEqual(product.ecotax_amount, 7.0)
         self.assertEqual(additional_line.amount, 7.0)
         self.assertEqual(variant.fixed_ecotax, 7.0)
+
+    def test_08_ecotax_by_country(self):
+        self._test_08_ecotax_by_country()
+
+    def test_09_ecotax_lines_frozen_on_posted_invoice(self):
+        """The ecotax lines of a posted document must not move anymore: the
+        tax lines, the VAT and the collector reports are built on them.
+        """
+        invoice = self._make_invoice(products=self._make_product(self.ecotax_fixed))
+        invoice.action_post()
+        ecotax_line = invoice.invoice_line_ids.ecotax_line_ids
+        with self.assertRaises(UserError):
+            ecotax_line.force_amount_unit = 7.0
+        with self.assertRaises(UserError):
+            # the guard is not limited to the fields the user can edit
+            ecotax_line.write({"amount_total": 42.0})
+        with self.assertRaises(UserError):
+            ecotax_line.unlink()
+        self.assertAlmostEqual(ecotax_line.amount_total, 5.0)
+
+    def test_10_ecotax_lines_kept_on_posting(self):
+        """Posting a document created in the same transaction keeps the ecotax.
+
+        The stored computed fields are computed lazily: when the document is
+        created and posted in the same transaction (an import, a wizard, a
+        test), the ecotax lines must not be recomputed once the document is
+        posted, otherwise they are dropped or recreated with a zero amount.
+        """
+        product = self._make_product(self.ecotax_fixed)
+        invoice = self.env["account.move"].create(
+            {
+                "move_type": "out_invoice",
+                "partner_id": self.invoice_partner.id,
+                "invoice_line_ids": [
+                    Command.create({"product_id": product.id, "quantity": 1.0})
+                ],
+            }
+        )
+        # nothing reads the ecotax amounts between the creation and the
+        # posting: the computed fields are still pending
+        invoice.action_post()
+        self.assertEqual(invoice.state, "posted")
+        self.assertAlmostEqual(invoice.amount_ecotax, 5.0)
+        self.assertEqual(len(invoice.invoice_line_ids.ecotax_line_ids), 1)
