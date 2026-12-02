@@ -105,10 +105,12 @@ class TestsaleEcotaxCommon(TestInvoiceEcotaxCommon):
         """
         Test default ecotax by country
         """
-        partner12 = self.env.ref("base.res_partner_12")
-        partner12.write({"country_id": self.env.ref("base.fr").id})
+        country_fr = self.env.ref("base.fr")
+        partner_fr = self.env["res.partner"].create(
+            {"name": "Ecotax FR partner", "country_id": country_fr.id}
+        )
         sale = self.create_sale_partner(
-            partner_id=partner12, products_and_qty=[(self.product_a, 1.0)]
+            partner_id=partner_fr, products_and_qty=[(self.product_a, 1.0)]
         )
         # no country ecotax classification is set, ecotax is taken by default
         self.assertEqual(
@@ -118,12 +120,10 @@ class TestsaleEcotaxCommon(TestInvoiceEcotaxCommon):
         self.ecotax_fixed.write(
             {"country_ids": [Command.link(self.env.ref("base.de").id)]}
         )
-        sale.write({"partner_id": partner12.id})
+        sale.write({"partner_id": partner_fr.id})
         self.assertFalse(sale.order_line.ecotax_line_ids.classification_id)
         # in case the same country is set, the ecotax is set as well
-        self.ecotax_fixed.write(
-            {"country_ids": [Command.link(self.env.ref("base.fr").id)]}
-        )
+        self.ecotax_fixed.write({"country_ids": [Command.link(country_fr.id)]})
         sale.write({"partner_id": sale.partner_id.id})
         self.assertEqual(
             sale.order_line.ecotax_line_ids.classification_id, self.ecotax_fixed
