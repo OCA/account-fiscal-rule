@@ -14,16 +14,31 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: account_ecotax_sale_tax
-#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__subtotal_ecotax
-msgid "Ecotax"
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_reduce_taxexcl
+msgid "Price Reduce Tax excl"
 msgstr ""
 
 #. module: account_ecotax_sale_tax
-#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__ecotax_amount_unit
-msgid "Ecotax Unit"
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_reduce_taxinc
+msgid "Price Reduce Tax incl"
 msgstr ""
 
 #. module: account_ecotax_sale_tax
 #: model:ir.model,name:account_ecotax_sale_tax.model_sale_order_line
 msgid "Sales Order Line"
+msgstr ""
+
+#. module: account_ecotax_sale_tax
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_subtotal
+msgid "Subtotal"
+msgstr ""
+
+#. module: account_ecotax_sale_tax
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_total
+msgid "Total"
+msgstr ""
+
+#. module: account_ecotax_sale_tax
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_tax
+msgid "Total Tax"
 msgstr ""
