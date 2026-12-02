@@ -17,16 +17,37 @@ msgstr ""
 "X-Generator: Weblate 5.10.2\n"
 
 #. module: account_ecotax_sale_tax
-#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__subtotal_ecotax
-msgid "Ecotax"
-msgstr "Imposta ecologica"
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_reduce_taxexcl
+msgid "Price Reduce Tax excl"
+msgstr ""
 
 #. module: account_ecotax_sale_tax
-#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__ecotax_amount_unit
-msgid "Ecotax Unit"
-msgstr "Unità imposta ecologica"
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_reduce_taxinc
+msgid "Price Reduce Tax incl"
+msgstr ""
 
 #. module: account_ecotax_sale_tax
 #: model:ir.model,name:account_ecotax_sale_tax.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "Riga ordine di vendita"
+
+#. module: account_ecotax_sale_tax
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_subtotal
+msgid "Subtotal"
+msgstr ""
+
+#. module: account_ecotax_sale_tax
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_total
+msgid "Total"
+msgstr ""
+
+#. module: account_ecotax_sale_tax
+#: model:ir.model.fields,field_description:account_ecotax_sale_tax.field_sale_order_line__price_tax
+msgid "Total Tax"
+msgstr ""
+
+#~ msgid "Ecotax"
+#~ msgstr "Imposta ecologica"
+
+#~ msgid "Ecotax Unit"
+#~ msgstr "Unità imposta ecologica"
