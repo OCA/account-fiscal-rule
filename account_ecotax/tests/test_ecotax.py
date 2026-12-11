@@ -482,3 +482,28 @@ class TestInvoiceEcotax(TestInvoiceEcotaxCommon):
         self.ecotax_fixed.default_fixed_ecotax = 8.0
         self.assertAlmostEqual(product.ecotax_line_product_ids.amount, 8.0)
         self.assertAlmostEqual(product.ecotax_amount, 8.0)
+
+    def test_09_ecotax_lines_kept_on_posting(self):
+        """Posting a document created in the same transaction keeps the ecotax.
+
+        The stored computed fields are computed lazily: when the document is
+        created and posted in the same transaction (an import, a wizard, a
+        test), the ecotax lines must not be recomputed once the document is
+        posted, otherwise they are dropped or recreated with a zero amount.
+        """
+        product = self._make_product(self.ecotax_fixed)
+        invoice = self.env["account.move"].create(
+            {
+                "move_type": "out_invoice",
+                "partner_id": self.invoice_partner.id,
+                "invoice_line_ids": [
+                    Command.create({"product_id": product.id, "quantity": 1.0})
+                ],
+            }
+        )
+        # nothing reads the ecotax amounts between the creation and the
+        # posting: the computed fields are still pending
+        invoice.action_post()
+        self.assertEqual(invoice.state, "posted")
+        self.assertAlmostEqual(invoice.amount_ecotax, 5.0)
+        self.assertEqual(len(invoice.invoice_line_ids.ecotax_line_ids), 1)
