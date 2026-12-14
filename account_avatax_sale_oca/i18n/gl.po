@@ -6,200 +6,253 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_avalara_salestax__sale_calculate_tax
+#, fuzzy
 msgid "Auto Calculate Tax on SO Save"
-msgstr ""
+msgstr "Calcular os impostos automaticamente ao gardar o pedido de venda"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_avalara_salestax__sale_calculate_tax
+#, fuzzy
 msgid ""
 "Automatically triggers API to calculate tax If changes made onSO's "
 "warehouse_id, tax_on_shipping_address, SO line's price_unit, discount, "
 "product_uom_qty"
 msgstr ""
+"Inicia automaticamente a API para calcular os impostos se se producen "
+"cambios no warehouse_id do onSO, en tax_on_shipping_address, no price_unit "
+"da liña do pedido de venda, no desconto ou en product_uom_qty"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__tax_amount
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order_line__tax_amt
+#, fuzzy
 msgid "AvaTax"
-msgstr ""
+msgstr "AvaTax"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model,name:account_avatax_sale_oca.model_avalara_salestax
+#, fuzzy
 msgid "AvaTax Configuration"
-msgstr ""
+msgstr "Configuración de AvaTax"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__avatax_request_log
+#, fuzzy
 msgid "Avatax API Request Log"
-msgstr ""
+msgstr "Rexistro de solicitudes da API de Avatax"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__avatax_response_log
+#, fuzzy
 msgid "Avatax API Response Log"
-msgstr ""
+msgstr "Rexistro de respostas da API de Avatax"
 
 #. module: account_avatax_sale_oca
 #: model_terms:ir.ui.view,arch_db:account_avatax_sale_oca.sale_order_update_form_view
+#, fuzzy
 msgid "Avatax Log"
-msgstr ""
+msgstr "Rexistro de Avatax"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__calculate_tax_on_save
+#, fuzzy
 msgid "Calculate Tax On Save"
-msgstr ""
+msgstr "Calcular impostos ao gardar"
 
 #. module: account_avatax_sale_oca
 #: model_terms:ir.ui.view,arch_db:account_avatax_sale_oca.sale_order_update_form_view
+#, fuzzy
 msgid "Compute Taxes"
-msgstr ""
+msgstr "Calcular impostos"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model,name:account_avatax_sale_oca.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: account_avatax_sale_oca
 #. odoo-python
 #: code:addons/account_avatax_sale_oca/models/partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Enabling the exemption status for all states may have tax compliance risks, and should be carefully considered.\n"
 "\n"
 " Please ensure that your tax advisor was consulted and the necessary tax exemption documentation was obtained for every state this Partner may have transactions."
 msgstr ""
+"Activar o estado de exención para todos os estados pode implicar riscos de "
+"cumprimento fiscal e debe considerarse con coidado.\n"
+"\n"
+" Asegúrese de consultar co seu asesor fiscal e de obter a documentación de "
+"exención de impostos necesaria para cada estado no que este contacto poida "
+"ter transaccións."
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_res_partner__property_exemption_country_wide
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_res_users__property_exemption_country_wide
+#, fuzzy
 msgid "Exemption Applies Country Wide"
-msgstr ""
+msgstr "A exención aplícase a todo o país"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__exemption_code_id
+#, fuzzy
 msgid "Exemption Code"
-msgstr ""
+msgstr "Código de exención"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__exemption_code
+#, fuzzy
 msgid "Exemption Number"
-msgstr ""
+msgstr "Número de exención"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__hide_exemption
+#, fuzzy
 msgid "Hide Exemption & Tax Based on shipping address"
-msgstr ""
+msgstr "Ocultar a exención e o imposto segundo o enderezo de envío"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_sale_order__exemption_code_id
+#, fuzzy
 msgid "It show the customer exemption code"
-msgstr ""
+msgstr "Mostra o código de exención do cliente"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_sale_order__exemption_code
+#, fuzzy
 msgid "It show the customer exemption number"
-msgstr ""
+msgstr "Mostra o número de exención do cliente"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model,name:account_avatax_sale_oca.model_account_move
+#, fuzzy
 msgid "Journal Entry"
-msgstr ""
+msgstr "Asento contable"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__location_code
+#, fuzzy
 msgid "Location Code"
-msgstr ""
+msgstr "Código de localización"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_sale_order__location_code
+#, fuzzy
 msgid "Origin address location code"
-msgstr ""
+msgstr "Código de localización do enderezo de orixe"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_avalara_salestax__override_line_taxes
+#, fuzzy
 msgid "Override Line Taxes"
-msgstr ""
+msgstr "Substituír os impostos da liña"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model,name:account_avatax_sale_oca.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model,name:account_avatax_sale_oca.model_sale_order_line
+#, fuzzy
 msgid "Sales Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model,name:account_avatax_sale_oca.model_account_tax
+#, fuzzy
 msgid "Tax"
-msgstr ""
+msgstr "Imposto"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__tax_address_id
+#, fuzzy
 msgid "Tax Address"
-msgstr ""
+msgstr "Enderezo fiscal"
 
 #. module: account_avatax_sale_oca
 #. odoo-python
 #: code:addons/account_avatax_sale_oca/models/partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Tax Compliance Risk"
-msgstr ""
+msgstr "Risco de incumprimento fiscal"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__tax_on_shipping_address
+#, fuzzy
 msgid "Tax based on shipping address"
-msgstr ""
+msgstr "Imposto baseado no enderezo de envío"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_sale_order__hide_exemption
+#, fuzzy
 msgid ""
 "Uncheck the this field to show exemption fields on SO/Invoice form view. "
 "Also, it will show Tax based on shipping address button"
 msgstr ""
+"Desmarque este campo para mostrar os campos de exención na vista do "
+"formulario de pedido de venda/factura. Ademais, mostrará o botón de imposto "
+"baseado no enderezo de envío"
 
 #. module: account_avatax_sale_oca
 #: model:ir.actions.server,name:account_avatax_sale_oca.action_sale_order_compute_taxes
+#, fuzzy
 msgid "Update taxes with AvaTax"
-msgstr ""
+msgstr "Actualizar os impostos con AvaTax"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_sale_order__is_avatax
+#, fuzzy
 msgid "Use Avatax API"
-msgstr ""
+msgstr "Usar a API de Avatax"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,field_description:account_avatax_sale_oca.field_avalara_salestax__use_partner_invoice_id
+#, fuzzy
 msgid "Use Invoice partner's customer code in SO"
-msgstr ""
+msgstr "Usar o código de cliente do contacto da factura no pedido de venda"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_avalara_salestax__use_partner_invoice_id
+#, fuzzy
 msgid "Use Sales Order's Invoice Address field to determine TaxableStatus"
 msgstr ""
+"Usar o campo Enderezo da factura do pedido de venda para determinar o estado "
+"de tributación"
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_avalara_salestax__override_line_taxes
+#, fuzzy
 msgid ""
 "When checked, the Avatax computed tax will replace any other taxes that may "
 "exist in the document line."
 msgstr ""
+"Cando está marcado, o imposto calculado por Avatax substituirá calquera "
+"outro imposto que poida existir na liña do documento."
 
 #. module: account_avatax_sale_oca
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_res_partner__property_exemption_country_wide
 #: model:ir.model.fields,help:account_avatax_sale_oca.field_res_users__property_exemption_country_wide
+#, fuzzy
 msgid ""
 "When enabled, the delivery address State is irrelevant when looking up the "
 "exemption status, meaning that the exemption is considered applicable for "
 "all states"
 msgstr ""
+"Cando está activado, o estado do enderezo de entrega é irrelevante ao "
+"consultar o estado de exención, o que significa que a exención se considera "
+"aplicable para todos os estados"
