@@ -6,73 +6,91 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_ecotax_tax
 #: model:ir.model,name:account_ecotax_tax.model_account_ecotax_classification
+#, fuzzy
 msgid "Account Ecotax Classification"
-msgstr ""
+msgstr "Clasificación de ecotaxa da conta"
 
 #. module: account_ecotax_tax
 #. odoo-python
 #: code:addons/account_ecotax_tax/models/product_product.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "All ecotax classification for a product should have the same countries "
 "allowed. This is a restriction of the account_ecotax_tax module."
 msgstr ""
+"Todas as clasificacións de ecotaxa dun produto deben ter os mesmos países "
+"permitidos. Esta é unha restrición do módulo account_ecotax_tax."
 
 #. module: account_ecotax_tax
 #: model:ir.model.fields,field_description:account_ecotax_tax.field_account_move_line__subtotal_ecotax
 #: model:ir.model.fields,field_description:account_ecotax_tax.field_account_tax__is_ecotax
+#, fuzzy
 msgid "Ecotax"
-msgstr ""
+msgstr "Ecotaxe"
 
 #. module: account_ecotax_tax
 #: model:ir.model.fields,field_description:account_ecotax_tax.field_account_move_line__ecotax_amount_unit
+#, fuzzy
 msgid "Ecotax Unit"
-msgstr ""
+msgstr "Unidade de ecotaxe"
 
 #. module: account_ecotax_tax
 #: model_terms:ir.ui.view,arch_db:account_ecotax_tax.ecotax_classification_form
+#, fuzzy
 msgid "Ecotaxes"
-msgstr ""
+msgstr "Ecotaxas"
 
 #. module: account_ecotax_tax
 #: model:ir.model,name:account_ecotax_tax.model_account_move_line
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: account_ecotax_tax
 #: model:ir.model,name:account_ecotax_tax.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: account_ecotax_tax
 #: model:ir.model.fields,field_description:account_ecotax_tax.field_account_ecotax_classification__purchase_ecotax_ids
+#, fuzzy
 msgid "Purchase EcoTax"
-msgstr ""
+msgstr "Ecotaxa de compra"
 
 #. module: account_ecotax_tax
 #: model:ir.model.fields,field_description:account_ecotax_tax.field_account_ecotax_classification__sale_ecotax_ids
+#, fuzzy
 msgid "Sale EcoTax"
-msgstr ""
+msgstr "Ecotaxa de venda"
 
 #. module: account_ecotax_tax
 #: model:ir.model,name:account_ecotax_tax.model_account_tax
+#, fuzzy
 msgid "Tax"
-msgstr ""
+msgstr "Imposto"
 
 #. module: account_ecotax_tax
 #: model:ir.model.fields,help:account_ecotax_tax.field_account_tax__is_ecotax
+#, fuzzy
 msgid ""
 "Warning : To include Ecotax in the VAT tax check this :\n"
 "1: check  \"included in base amount \"\n"
 "2: The Ecotax sequence must be less then VAT tax (in sale and purchase)"
 msgstr ""
+"Aviso: para incluír a ecotaxa no imposto de IVE, comprobe isto:\n"
+"1: marque «incluído no importe base»\n"
+"2: a secuencia da ecotaxa debe ser menor que a do imposto de IVE (na venda e "
+"na compra)"
