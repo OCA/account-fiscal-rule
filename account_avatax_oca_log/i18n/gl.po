@@ -6,16 +6,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 17:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_avatax_oca_log
 #: model:mail.template,body_html:account_avatax_oca_log.reaching_limit_avatax_api_call_email
+#, fuzzy
 msgid ""
 "<p>Hello.</p>\n"
 "            <br/>\n"
@@ -30,132 +33,176 @@ msgid ""
 "            <p style=\"font-family: arial, sans-serif; font-size: 12.8px;\">Support Team.</p>\n"
 "        "
 msgstr ""
+"<p>Ola.</p>\n"
+"            <br/>\n"
+"            <p>\n"
+"                O número de chamadas á API de Avatax superou onte o límite.\n"
+"            </p>\n"
+"            <p style=\"font-family: arial, sans-serif; font-size: 12.8px;\">"
+"Transaccións de venda : <t t-out=\"ctx.get('sales_call_count')\"/></p>\n"
+"            <p style=\"font-family: arial, sans-serif; font-size: 12.8px;\">"
+"Transaccións de factura : <t t-out=\"ctx.get('invoices_call_count')\"/></p>\n"
+"            <br/>\n"
+"            <p style=\"font-family: arial, sans-serif; font-size: 12.8px;\">"
+"Grazas pola súa colaboración.</p>\n"
+"            <p style=\"font-family: arial, sans-serif; font-size: 12.8px;\">"
+"Un saúdo,</p>\n"
+"            <p style=\"font-family: arial, sans-serif; font-size: 12.8px;\">"
+"Equipo de asistencia.</p>\n"
+"        "
 
 #. module: account_avatax_oca_log
 #: model_terms:ir.ui.view,arch_db:account_avatax_oca_log.res_config_settings_view_form
+#, fuzzy
 msgid "API Call Counter"
-msgstr ""
+msgstr "Contador de chamadas á API"
 
 #. module: account_avatax_oca_log
 #: model:ir.model,name:account_avatax_oca_log.model_avalara_salestax
+#, fuzzy
 msgid "AvaTax Configuration"
-msgstr ""
+msgstr "Configuración de AvaTax"
 
 #. module: account_avatax_oca_log
 #: model:ir.actions.server,name:account_avatax_oca_log.ir_cron_avatax_api_call_counter_ir_actions_server
+#, fuzzy
 msgid "Avatax API Call Counter"
-msgstr ""
+msgstr "Contador de chamadas á API de Avatax"
 
 #. module: account_avatax_oca_log
 #: model:mail.template,name:account_avatax_oca_log.reaching_limit_avatax_api_call_email
 #: model:mail.template,subject:account_avatax_oca_log.reaching_limit_avatax_api_call_email
+#, fuzzy
 msgid "Avatax API Call Reaching Limit"
-msgstr ""
+msgstr "Chamadas á API de Avatax ao acadar o límite"
 
 #. module: account_avatax_oca_log
 #: model:ir.model,name:account_avatax_oca_log.model_avatax_log
+#, fuzzy
 msgid "Avatax API call counter"
-msgstr ""
+msgstr "Contador de chamadas á API de Avatax"
 
 #. module: account_avatax_oca_log
 #: model_terms:ir.ui.view,arch_db:account_avatax_oca_log.res_config_settings_view_form
+#, fuzzy
 msgid "Avatax API call counter limit."
-msgstr ""
+msgstr "Límite do contador de chamadas á API de Avatax."
 
 #. module: account_avatax_oca_log
 #: model_terms:ir.ui.view,arch_db:account_avatax_oca_log.res_config_settings_view_form
+#, fuzzy
 msgid "Avatax API call counter send notification email on this email."
 msgstr ""
+"Enviar o correo electrónico de notificación do contador de chamadas á API de "
+"Avatax a este enderezo."
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_res_config_settings__avatax_api_call_notification_ids
+#, fuzzy
 msgid "Avatax Api Call Notification"
-msgstr ""
+msgstr "Notificación de chamadas á API de Avatax"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__avatax_request
+#, fuzzy
 msgid "Avatax Request"
-msgstr ""
+msgstr "Solicitude de Avatax"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__avatax_response
+#, fuzzy
 msgid "Avatax Response"
-msgstr ""
+msgstr "Resposta de Avatax"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__avatax_type
 #: model_terms:ir.ui.view,arch_db:account_avatax_oca_log.avatax_log_form_view
+#, fuzzy
 msgid "Avatax Type"
-msgstr ""
+msgstr "Tipo de Avatax"
 
 #. module: account_avatax_oca_log
 #: model:ir.actions.act_window,name:account_avatax_oca_log.avatax_log_act_window
 #: model:ir.ui.menu,name:account_avatax_oca_log.menu_avatax_log
+#, fuzzy
 msgid "Avatax log"
-msgstr ""
+msgstr "Rexistro de Avatax"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_res_config_settings__call_counter_limit
 #: model_terms:ir.ui.view,arch_db:account_avatax_oca_log.res_config_settings_view_form
+#, fuzzy
 msgid "Call Counter Limit"
-msgstr ""
+msgstr "Límite do contador de chamadas"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields.selection,name:account_avatax_oca_log.selection__avatax_log__avatax_type__cancel
+#, fuzzy
 msgid "Cancel / Void"
-msgstr ""
+msgstr "Cancelar / Anular"
 
 #. module: account_avatax_oca_log
 #: model:ir.model,name:account_avatax_oca_log.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields.selection,name:account_avatax_oca_log.selection__avatax_log__avatax_type__salesinvoice
+#, fuzzy
 msgid "Invoice Transaction"
-msgstr ""
+msgstr "Transacción de factura"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields,field_description:account_avatax_oca_log.field_avatax_log__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: account_avatax_oca_log
 #: model_terms:ir.ui.view,arch_db:account_avatax_oca_log.res_config_settings_view_form
+#, fuzzy
 msgid "Notification"
-msgstr ""
+msgstr "Notificación"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields.selection,name:account_avatax_oca_log.selection__avatax_log__avatax_type__others
+#, fuzzy
 msgid "Others"
-msgstr ""
+msgstr "Outros"
 
 #. module: account_avatax_oca_log
 #: model:ir.model.fields.selection,name:account_avatax_oca_log.selection__avatax_log__avatax_type__salesorder
+#, fuzzy
 msgid "Sale Transaction"
-msgstr ""
+msgstr "Transacción de venda"
