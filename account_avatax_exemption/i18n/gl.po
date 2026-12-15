@@ -6,216 +6,261 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 17:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.form_breadcrumb
+#, fuzzy
 msgid "/ My Exemptions"
-msgstr ""
+msgstr "/ As miñas exencións"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Are you sure you want to Cancel the Custom Rule?"
-msgstr ""
+msgstr "Confirma que quere cancelar a regra personalizada?"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Are you sure you want to Enable the Custom Rule?"
-msgstr ""
+msgstr "Confirma que quere activar a regra personalizada?"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_form_view
+#, fuzzy
 msgid "Are you sure you want to Enable the Exemptions?"
-msgstr ""
+msgstr "Confirma que quere activar as exencións?"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Are you sure you want to cancel the Custom Rules?"
-msgstr ""
+msgstr "Confirma que quere cancelar as regras personalizadas?"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_form_view
+#, fuzzy
 msgid "Are you sure you want to cancel the Exemptions?"
-msgstr ""
+msgstr "Confirma que quere cancelar as exencións?"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_product_tax_code
+#, fuzzy
 msgid "AvaTax Code"
-msgstr ""
+msgstr "Código AvaTax"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_avalara_salestax
+#, fuzzy
 msgid "AvaTax Configuration"
-msgstr ""
+msgstr "Configuración de AvaTax"
 
 #. module: account_avatax_exemption
 #: model:ir.actions.act_window,name:account_avatax_exemption.exemption_rule_act_window
 #: model:ir.model,name:account_avatax_exemption.model_exemption_code_rule
 #: model:ir.ui.menu,name:account_avatax_exemption.menu_exemption_rule
+#, fuzzy
 msgid "Avatax Custom Rules"
-msgstr ""
+msgstr "Regras personalizadas de Avatax"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_res_partner_exemption
+#, fuzzy
 msgid "Avatax Exemption"
-msgstr ""
+msgstr "Exención de Avatax"
 
 #. module: account_avatax_exemption
 #: model:ir.actions.server,name:account_avatax_exemption.ir_cron_download_exemption_ir_actions_server
+#, fuzzy
 msgid "Avatax Exemption Download"
-msgstr ""
+msgstr "Descarga de exencións de Avatax"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Avatax Exemption Rule export is disabled in Avatax configuration"
 msgstr ""
+"A exportación de regras de exención de Avatax está desactivada na "
+"configuración de Avatax"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_res_partner_exemption_type
+#, fuzzy
 msgid "Avatax Exemption Type"
-msgstr ""
+msgstr "Tipo de exención de Avatax"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/avalara_salestax.py:0
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Avatax Exemption export is disabled in Avatax configuration"
 msgstr ""
+"A exportación de exencións de Avatax está desactivada na configuración de "
+"Avatax"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.view_partner_details_form_inherit1_exemption
+#, fuzzy
 msgid "Avatax Exemption related settings are managed on"
-msgstr ""
+msgstr "Os axustes relacionados coas exencións de Avatax xestiónanse en"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__avatax_rate
+#, fuzzy
 msgid "Avatax Rate"
-msgstr ""
+msgstr "Taxa de Avatax"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__avatax_id
+#, fuzzy
 msgid "Avatax Rule ID"
-msgstr ""
+msgstr "ID da regra de Avatax"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_product_tax_code__rule_ids
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_res_country_state__rule_ids
+#, fuzzy
 msgid "Avatax Rules"
-msgstr ""
+msgstr "Regras de Avatax"
 
 #. module: account_avatax_exemption
 #: model:ir.actions.server,name:account_avatax_exemption.ir_cron_export_exemption_rule_ir_actions_server
+#, fuzzy
 msgid "Avatax Rules: Export New Rules"
-msgstr ""
+msgstr "Regras de Avatax: exportar regras novas"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__avatax_tax_code
+#, fuzzy
 msgid "Avatax Tax Code"
-msgstr ""
+msgstr "Código de imposto de Avatax"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_product_product__avatax_item_id
+#, fuzzy
 msgid "Avatax TaxItem"
-msgstr ""
+msgstr "Avatax TaxItem"
 
 #. module: account_avatax_exemption
 #: model:ir.actions.server,name:account_avatax_exemption.ir_cron_export_new_tax_item_ir_actions_server
+#, fuzzy
 msgid "Avatax TaxItem: Export New Items"
-msgstr ""
+msgstr "Avatax TaxItem: Exportar novos elementos"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Avatax rate range is from 0 to 100"
-msgstr ""
+msgstr "O intervalo da taxa de Avatax vai de 0 a 100"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_form_view
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Cancel Failed Job"
-msgstr ""
+msgstr "Cancelar o traballo fallido"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields.selection,name:account_avatax_exemption.selection__exemption_code_rule__state__cancel
+#, fuzzy
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_avalara_salestax__avatax_company_id
+#, fuzzy
 msgid "Company ID"
-msgstr ""
+msgstr "ID da compañía"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_res_country_state
+#, fuzzy
 msgid "Country state"
-msgstr ""
+msgstr "Provincia do país"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_code_form_view
+#, fuzzy
 msgid "Create Custom Rules"
-msgstr ""
+msgstr "Crear regras personalizadas"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Custom Rules"
-msgstr ""
+msgstr "Regras personalizadas"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields.selection,name:account_avatax_exemption.selection__exemption_code_rule__state__done
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "Feito"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields.selection,name:account_avatax_exemption.selection__exemption_code_rule__state__draft
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_table
+#, fuzzy
 msgid "Effective Date"
-msgstr ""
+msgstr "Data efectiva"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Enable Custom Rule"
-msgstr ""
+msgstr "Activar regra personalizada"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_form_view
+#, fuzzy
 msgid "Enable Exemptions"
-msgstr ""
+msgstr "Activar exencións"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__exemption_code_id
@@ -224,265 +269,319 @@ msgstr ""
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_res_partner_exemption_type__exemption_code_id
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_code_form_view
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_table
+#, fuzzy
 msgid "Entity Use Code"
-msgstr ""
+msgstr "Código de uso da entidade"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_res_partner_exemption_business_type
+#, fuzzy
 msgid "Exemption Activity Type"
-msgstr ""
+msgstr "Tipo de actividade de exención"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_exemption_code
+#, fuzzy
 msgid "Exemption Code"
-msgstr ""
+msgstr "Código de exención"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_avalara_salestax__exemption_export
+#, fuzzy
 msgid "Exemption Export"
-msgstr ""
+msgstr "Exportación de exencións"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_avalara_salestax__exemption_rule_export
+#, fuzzy
 msgid "Exemption Rule Export"
-msgstr ""
+msgstr "Exportación de regras de exención"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_code_form_view
+#, fuzzy
 msgid "Exemption Rules"
-msgstr ""
+msgstr "Regras de exención"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Exemption status needs to be in Cancel status to enable"
-msgstr ""
+msgstr "O estado da exención ten que ser «Cancelado» para poder activala"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Exemption status needs to be in Done status to cancel"
-msgstr ""
+msgstr "O estado da exención ten que ser «Feito» para poder cancelala"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.portal_layout
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.portal_my_home_exemptions
+#, fuzzy
 msgid "Exemptions"
-msgstr ""
+msgstr "Exencións"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/controller/main.py:0
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_table
+#, fuzzy
 msgid "Expiry Date"
-msgstr ""
+msgstr "Data de vencemento"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_form_view
+#, fuzzy
 msgid "Export Exemptions"
-msgstr ""
+msgstr "Exportar exencións"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.view_avalara_salestax_form
+#, fuzzy
 msgid "Export New TaxItems"
-msgstr ""
+msgstr "Exportar novos TaxItems"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Export Rules"
-msgstr ""
+msgstr "Exportar regras"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_followup
+#, fuzzy
 msgid "History"
-msgstr ""
+msgstr "Historial"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.view_avalara_salestax_form
+#, fuzzy
 msgid "Import Exemption Activity Type"
-msgstr ""
+msgstr "Importar tipo de actividade de exención"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.view_avalara_salestax_form
+#, fuzzy
 msgid "Import Exemptions"
-msgstr ""
+msgstr "Importar exencións"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.view_avalara_salestax_form
+#, fuzzy
 msgid "Import Nexus Fed State Info"
-msgstr ""
+msgstr "Importar información dos estados federais de Nexus"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.view_avalara_salestax_form
+#, fuzzy
 msgid "Import TaxItems"
-msgstr ""
+msgstr "Importar TaxItems"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields.selection,name:account_avatax_exemption.selection__exemption_code_rule__state__progress
+#, fuzzy
 msgid "In Progress"
-msgstr ""
+msgstr "En curso"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__is_all_juris
+#, fuzzy
 msgid "Is All Juris"
-msgstr ""
+msgstr "É todas as xurisdicións"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__name
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_followup
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "New"
-msgstr ""
+msgstr "Novo"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/controller/main.py:0
+#, fuzzy
 msgid "Newest"
-msgstr ""
+msgstr "Máis recente"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "No Customer code added in Partner"
-msgstr ""
+msgstr "Non se engadiu ningún código de cliente no contacto"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "No Exemption Lines added"
-msgstr ""
+msgstr "Non se engadiu ningunha liña de exención"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.portal_my_exemptions
+#, fuzzy
 msgid "No exemptions found."
-msgstr ""
+msgstr "Non se atoparon exencións."
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_product_template
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_product_category
+#, fuzzy
 msgid "Product Category"
-msgstr ""
+msgstr "Categoría de produto"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: account_avatax_exemption
 #: model:ir.model,name:account_avatax_exemption.model_queue_job
+#, fuzzy
 msgid "Queue Job"
-msgstr ""
+msgstr "Traballo da cola"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__state_id
+#, fuzzy
 msgid "Region"
-msgstr ""
+msgstr "Rexión"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemption_rule_form_view
+#, fuzzy
 msgid "Reset to Draft"
-msgstr ""
+msgstr "Restablecer a borrador"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code__rule_ids
+#, fuzzy
 msgid "Rule"
-msgstr ""
+msgstr "Regra"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Rule is not in Cancelled state to Re-Export Custom Rule"
 msgstr ""
+"A regra non está en estado Cancelado para volver exportar a regra "
+"personalizada"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Rule is not in Done state to Cancel Custom Rule"
-msgstr ""
+msgstr "A regra non está en estado Feito para cancelar a regra personalizada"
 
 #. module: account_avatax_exemption
 #. odoo-python
 #: code:addons/account_avatax_exemption/models/exemption.py:0
+#, fuzzy
 msgid "Rule is not in Draft state to Export Custom Rule"
-msgstr ""
+msgstr "A regra non está en estado Borrador para exportar a regra personalizada"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__state
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_followup
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_followup
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_table
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_avalara_salestax__tax_item_export
+#, fuzzy
 msgid "Tax Item Export"
-msgstr ""
+msgstr "Exportación de Tax Items"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code_rule__taxable
+#, fuzzy
 msgid "Taxable"
-msgstr ""
+msgstr "Impoñible"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_exemption_code__flag
+#, fuzzy
 msgid "Taxed by default"
-msgstr ""
+msgstr "Gravado de forma predeterminada"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,help:account_avatax_exemption.field_avalara_salestax__avatax_company_id
+#, fuzzy
 msgid "The company ID as defined in the Admin Console of AvaTax"
 msgstr ""
+"O ID da empresa tal como se define na consola de administración de AvaTax"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,field_description:account_avatax_exemption.field_avalara_salestax__use_commercial_entity
+#, fuzzy
 msgid "Use Commercial Entity"
-msgstr ""
+msgstr "Usar entidade comercial"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.exemptions_followup
+#, fuzzy
 msgid "View Exemption:"
-msgstr ""
+msgstr "Ver exención:"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.portal_my_exemptions
+#, fuzzy
 msgid "Your Exemptions"
-msgstr ""
+msgstr "As súas exencións"
 
 #. module: account_avatax_exemption
 #: model:ir.model.fields,help:account_avatax_exemption.field_exemption_code__flag
+#, fuzzy
 msgid "helps to add custom rules for the nexus Avatax states"
 msgstr ""
+"axuda a engadir regras personalizadas para os estados con nexo de Avatax"
 
 #. module: account_avatax_exemption
 #: model_terms:ir.ui.view,arch_db:account_avatax_exemption.view_partner_details_form_inherit1_exemption
+#, fuzzy
 msgid "the parent company"
-msgstr ""
+msgstr "a empresa matriz"
