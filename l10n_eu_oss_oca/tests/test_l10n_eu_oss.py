@@ -2,11 +2,18 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 
 from odoo import Command
+from odoo.exceptions import ValidationError
 
 from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestL10nEuOss(BaseCommon):
+    _test_user_groups = (
+        "base.group_user",
+        "base.group_partner_manager",
+        "account.group_account_manager",
+    )
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -131,7 +138,7 @@ class TestL10nEuOss(BaseCommon):
         self.assertEqual(len(fpos_id.tax_ids), 4)
         self.assertTrue(dest_tax.price_include)
         self.assertEqual(
-            fpos_id.tax_map[self.general_tax.id],
+            fpos_id.tax_map[str(self.general_tax.id)],
             [dest_tax.id],
         )
         self.assertEqual(
@@ -180,3 +187,46 @@ class TestL10nEuOss(BaseCommon):
             ]
         )
         self.assertEqual(move.tax_country_id, move.company_id.account_fiscal_country_id)
+
+    def test_missing_europe_group(self):
+        self.env["ir.model.data"].sudo().search(
+            [("module", "=", "base"), ("name", "=", "europe")]
+        ).unlink()
+        with self.assertRaises(ValidationError):
+            self.oss_wizard._get_eu_res_country_group()
+
+    def test_relaunch_reuses_taxes(self):
+        """Launching the wizard again for a country does not duplicate taxes, tax
+        groups or fiscal positions."""
+        wizard_vals = {
+            "company_id": self.company_main.id,
+            "general_tax": self.general_tax.id,
+            "reduced_tax": self.reduced_tax.id,
+        }
+        for _i in range(2):
+            wizard = self._oss_wizard_create(wizard_vals)
+            wizard.todo_country_ids = [Command.set([self.country_fr.id])]
+            wizard.generate_eu_oss_taxes()
+            fpos = self._fpos_search(self.country_fr.id)
+            self.assertEqual(len(fpos), 1)
+            self.assertEqual(sorted(fpos.tax_ids.mapped("amount")), [10.0, 20.0])
+            self.assertEqual(
+                self.account_tax.search_count(
+                    [("oss_country_id", "=", self.country_fr.id)]
+                ),
+                2,
+            )
+
+    def test_invoice_gets_oss_tax(self):
+        """The product tax is replaced by the one of the customer country."""
+        wizard = self._oss_wizard_create(
+            {"company_id": self.company_main.id, "general_tax": self.general_tax.id}
+        )
+        country_de = self.env.ref("base.de")
+        wizard.todo_country_ids = [Command.set(country_de.ids)]
+        wizard.generate_eu_oss_taxes()
+        fpos = self._fpos_search(country_de.id)
+        self.assertTrue(fpos.oss_oca)
+        tax = fpos.map_tax(self.general_tax)
+        self.assertEqual(tax.oss_country_id, country_de)
+        self.assertEqual(tax.amount, 19)

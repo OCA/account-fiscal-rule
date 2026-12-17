@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_oss_tax_rate_user,access_oss_tax_rate_user,oss.tax.rate,account.group_account_invoice,r,
+access_oss_tax_rate_manager,access_oss_tax_rate_manager,oss.tax.rate,account.group_account_manager,crud,
+access_l10n_eu_oss_wizard_user,access_l10n_eu_oss_wizard_user,l10n.eu.oss.wizard,account.group_account_invoice,r,
+access_l10n_eu_oss_wizard_manager,access_l10n_eu_oss_wizard_manager,l10n.eu.oss.wizard,account.group_account_manager,crud,

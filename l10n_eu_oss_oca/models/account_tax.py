@@ -9,5 +9,4 @@ class AccountTax(models.Model):
 
     oss_country_id = fields.Many2one(
         comodel_name="res.country",
-        string="Oss Country",
     )
