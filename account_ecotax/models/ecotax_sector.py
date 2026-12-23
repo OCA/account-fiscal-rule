@@ -12,3 +12,9 @@ class EcotaxSector(models.Model):
     name = fields.Char(required=True)
     description = fields.Char()
     active = fields.Boolean(default=True)
+    mandatory_display = fields.Boolean(
+        help="In some country, some ecotax should be displayed"
+        "on product page, invoices, etc."
+        "Like DEEE in France",
+        default=False,
+    )
