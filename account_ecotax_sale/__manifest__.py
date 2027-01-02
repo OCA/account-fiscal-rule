@@ -2,8 +2,8 @@
 #   @author Mourad EL HADJ MIMOUNE <mourad.elhadj.mimoune@akretion.com>
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 {
-    "name": "sale Ecotax Management",
-    "summary": "Sale Ecotaxe",
+    "name": "Sale Ecotax Management",
+    "summary": "Sale Ecotax",
     "version": "18.0.2.0.1",
     "maintainers": ["mourad-ehm", "florian-dacosta"],
     "author": "Akretion,Odoo Community Association (OCA)",
