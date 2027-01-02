@@ -10,8 +10,8 @@ class SaleOrder(models.Model):
     _inherit = "sale.order"
 
     amount_ecotax = fields.Float(
-        digits="Ecotaxe",
-        string="Included Ecotaxe",
+        digits="Ecotax",
+        string="Included Ecotax",
         store=True,
         compute="_compute_ecotax",
     )

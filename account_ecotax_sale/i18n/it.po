@@ -119,7 +119,7 @@ msgstr "ID"
 
 #. module: account_ecotax_sale
 #: model:ir.model.fields,field_description:account_ecotax_sale.field_sale_order__amount_ecotax
-msgid "Included Ecotaxe"
+msgid "Included Ecotax"
 msgstr "Inclusa tassa ecologica"
 
 #. module: account_ecotax_sale
